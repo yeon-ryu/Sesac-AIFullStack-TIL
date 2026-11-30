@@ -103,4 +103,7 @@ pip install langgraph langchain
 
 # 문서와 벡터를 저장해 놓는 chroma 를 사용하기 위한 라이브러리
 pip install langchain_chroma
+
+# 하이브리드 검색, 리랭킹, 비교 평가 등 RAG 추가 기능 사용을 위한 라이브러리
+pip install rank_bm25 langchain-classic
 ```
