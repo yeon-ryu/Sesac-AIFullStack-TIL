@@ -163,11 +163,7 @@ for place, travelers, price in [("아쿠아리움", 1, 35000), ("석촌호수", 
     print(case_result["message"])
 ```
 
-## Reducer / Routing
-
-누적과 조건 분기
-
-### Reducer
+## Reducer
 
 리듀서(reducer) : 상태의 기존 값과 새 갱신값을 결합하는 규칙
 
@@ -224,5 +220,4 @@ for state in raesearch_states:
 
 - [LangGraph](#langgraph)
   - [State / Node / Endge](#state--node--endge)
-  - [Reducer / Routing](#reducer--routing)
-    - [Reducer](#reducer)
+  - [Reducer](#reducer)
