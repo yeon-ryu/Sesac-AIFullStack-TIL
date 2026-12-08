@@ -295,16 +295,10 @@ Dataset : 분석, 머신러닝(AI) 모델 학습, 보고 등의 목적으로 체
     - baseline_target 이나 fixed_traget 등을 설정에 넣어줘서 사용한다.
 - Dataset 을 생성 : `--create-dataset` (코드에서 설정한 옵션) → LanSmith 의 Datasets & Experiments 에서 확인 가능
     
-    !image.png
-    
     같은 데이터셋, 같은기준으로 다른 target 을 넣으면 비교할 수 있다.
-    
-    !image.png
-    
+        
     check → compare
-    
-    !image.png
-    
+        
     마지막 항목에서, fixed 는 다 찾아왔지만 실패 이유를 제대로 알려준 건 fixed 이기에 fixed 만 1점 점수를 준다. baseline 은 아예 장소 자체를 못 찾아왔기에 0점이다.
     
 - 수정 전 버전 평가 : `--evaluate-baseline` (코드에서 설정한 옵션)

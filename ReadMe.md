@@ -109,4 +109,10 @@ pip install rank_bm25 langchain-classic
 
 # langgraph 라이브러리
 pip install langgraph
+
+# FastAPI 프레임워크
+pip install fastapi
+
+# 파일 사용 라이브러리
+pip install python-multipart
 ```
