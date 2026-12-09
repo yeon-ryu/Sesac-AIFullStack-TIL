@@ -33,6 +33,10 @@ Ctrl + Shift + P : python select interpreter → 사용할 가상 환경 선택
  - 설정 → notebook output, notebook mouse 등 으로 개별 설정
  - import 구문도 셀에 존재해야 함, 실제 파이썬 코드와 문법이 약간 다름, 코드를 실행해야 실행 메모리에 저장됨
 
+### REST Client
+- VSCode 에서 .http 파일을 테스트해볼 수 있게 해주는 확장 프로그램
+- Send Request 누르면 실행 가능
+
 ## React 개발 환경 설정
 ### Next.js 프로젝트 생성
 ```bash
